@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.10.19] - 2026-12-02
+
 ### Changed
 
 - **`mattermost/mattermost-team-edition:12.1.0` moved to `mattermost/mattermost-team-edition:12.1.1`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
@@ -433,7 +437,8 @@ v1.2.0.
 
 - Shellcheck findings in both restore scripts.
 
-[Unreleased]: https://github.com/heyvaldemar/mattermost-traefik-letsencrypt-docker-compose/compare/v1.10.18...HEAD
+[Unreleased]: https://github.com/heyvaldemar/mattermost-traefik-letsencrypt-docker-compose/compare/v1.10.19...HEAD
+[1.10.19]: https://github.com/heyvaldemar/mattermost-traefik-letsencrypt-docker-compose/compare/v1.10.18...v1.10.19
 [1.10.18]: https://github.com/heyvaldemar/mattermost-traefik-letsencrypt-docker-compose/compare/v1.10.17...v1.10.18
 [1.10.17]: https://github.com/heyvaldemar/mattermost-traefik-letsencrypt-docker-compose/compare/v1.10.16...v1.10.17
 [1.10.16]: https://github.com/heyvaldemar/mattermost-traefik-letsencrypt-docker-compose/compare/v1.10.15...v1.10.16
